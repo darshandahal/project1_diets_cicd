@@ -17,7 +17,7 @@ OUT_PLOTS.mkdir(parents=True, exist_ok=True)
 # Load
 df = pd.read_csv(DATA_PATH)
 
-# Ensure numeric columns exist and normalize names
+# Ensure numeric columns exist and normalize names for easy access
 # Accept common variants by searching column names
 def find_col(names):
     for n in names:
@@ -106,5 +106,6 @@ scatterfile = OUT_PLOTS / "top5_scatter.png"
 plt.savefig(scatterfile, dpi=150)
 plt.close()
 print(f"Saved: {scatterfile}")
+
 
 print("\nDone.")

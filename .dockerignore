@@ -1,0 +1,19 @@
+# Ignore Python virtual environment
+venv/
+
+# Ignore Python cache and temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Ignore output and screenshots (optional for smaller image)
+outputs/
+screenshots/
+
+# Ignore Git and editor files if any
+.git/
+.gitignore
+.DS_Store
+*.swp
